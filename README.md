@@ -143,9 +143,13 @@ make config=Debug_amd64 -j 16 kernelimage
 
 
 <!-- ROADMAP -->
-## Roadmap
+## Roadmap/Milestones
 - Utilizing [Profile-Guided Optimization](https://clang.llvm.org/docs/UsersManual.html#profile-guided-optimization)
 - Automating setup with Docker
+- Kernel text blit library
+  - Should be able to draw to a pointer with a specific format specifier.
+- Multithreaded logger (pool?)
+- TTY driver
 - Bringing back SMP Support (Relocation Errors)
 - Syscalls
 - Context Switching And Per-process Control Blocks
@@ -154,8 +158,8 @@ make config=Debug_amd64 -j 16 kernelimage
 - USB 3.0 Support
   * Specifically USB Keyboard & Mouse Support is more relevant
 - PCIe Driver Support
-- Userspace (?)
-- Profit (????)
+- Scheduler
+- Userspace
 
 
 <!-- CONTRIBUTING -->
